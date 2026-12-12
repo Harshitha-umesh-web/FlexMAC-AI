@@ -1,0 +1,5 @@
+Selected lines from archived Xcelium regression; original full log withheld.
+Passed Cases : 1008
+Failed Cases : 0
+Total Errors : 0
+>>> FLEXMAC-AI: HARDWARE MATCHES SOFTWARE GOLDEN MODEL <<<
